@@ -1,0 +1,3 @@
+post_remove() {
+  rm -f /etc/libinput/plugins/10-mouse-speed.lua
+}

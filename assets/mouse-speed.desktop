@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Mouse Speed
+Comment=Change how far the cursor travels
+Exec=mouse-speed
+Icon=mouse-speed
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=mouse;pointer;cursor;speed;sensitivity;dpi;
+StartupWMClass=mouse-speed

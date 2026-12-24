@@ -1,0 +1,15 @@
+[package]
+name = "mouse-speed"
+version = "1.0.0"
+edition = "2024"
+description = "A live mouse speed slider for KDE Plasma that goes past the 2x limit"
+license = "MIT"
+repository = "https://github.com/pramodexe/mouse-speed"
+
+[dependencies]
+eframe = { version = "0.38.1", default-features = false, features = ["glow", "wayland", "x11", "default_fonts", "accesskit"] }
+zbus = "5.19"
+
+[profile.release]
+lto = "thin"
+strip = true
