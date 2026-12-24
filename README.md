@@ -8,13 +8,21 @@ Drag the slider and feel the change right away. KDE itself stops at 2x. This app
 
 You need KDE Plasma 6 on Wayland, on Arch Linux or a system based on it (CachyOS, EndeavourOS, Manjaro).
 
+Download the `.pkg.tar.zst` file from the [latest release](https://github.com/pramodexe/mouse-speed/releases/latest), then run this in the folder you saved it to:
+
+```
+sudo pacman -U mouse-speed-*-x86_64.pkg.tar.zst
+```
+
+Then open **Mouse Speed** from your app menu.
+
+### Build it yourself
+
 ```
 git clone https://github.com/pramodexe/mouse-speed
 cd mouse-speed/packaging
 makepkg -si
 ```
-
-Then open **Mouse Speed** from your app menu.
 
 ## Use
 
